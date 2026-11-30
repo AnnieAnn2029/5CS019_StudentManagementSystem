@@ -1,21 +1,12 @@
 package com.christie.sms;
 
-/**
- * Abstract superclass representing a general person in the school system.
- * Provides shared attributes and enforces a details summary in subclasses.
- */
+// Abstract base class for people in the school system
 public abstract class Person {
     private int id;
     private String name;
     private String surname;
 
-    /**
-     * Creates a new Person with an ID, first name, and surname.
-     * 
-     * @param id      unique identifier
-     * @param name    first name
-     * @param surname last name
-     */
+    // Creates a Person with an ID, name, and surname
     public Person(int id, String name, String surname) {
         this.id = id;
         this.name = name;
@@ -46,10 +37,6 @@ public abstract class Person {
         this.surname = surname;
     }
 
-    /**
-     * Returns a formatted summary of the person's details.
-     * 
-     * @return formatted details string
-     */
+    // Returns a formatted summary of the person's details
     public abstract String getDetails();
 }
