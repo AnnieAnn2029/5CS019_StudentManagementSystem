@@ -6,6 +6,10 @@ public abstract class Person {
     private String name;
     private String surname;
 
+    // Default constructor required for JSON deserialization
+    public Person() {
+    }
+
     // Creates a Person with an ID, name, and surname
     public Person(int id, String name, String surname) {
         this.id = id;

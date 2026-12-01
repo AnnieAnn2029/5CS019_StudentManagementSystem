@@ -7,6 +7,12 @@ import java.util.Map;
 public class Student extends Person {
     private Map<String, Double> lessons;
 
+    // Default constructor required for Spring Boot JSON mapping
+    public Student() {
+        super();
+        this.lessons = new HashMap<>();
+    }
+
     // Creates a new Student with an ID, first name, and surname
     public Student(int id, String name, String surname) {
         super(id, name, surname);
@@ -20,6 +26,10 @@ public class Student extends Person {
 
     public Map<String, Double> getLessons() {
         return lessons;
+    }
+
+    public void setLessons(Map<String, Double> lessons) {
+        this.lessons = lessons;
     }
 
     // Calculates the student's average mark across all their lessons
